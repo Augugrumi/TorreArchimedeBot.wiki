@@ -16,4 +16,4 @@ _The wiki is freely editable by anyone!_
 ## It is time to kick off!
 
 So, if you feel ready to start digging in TorreArchimedeBot development, let's
-start [setting up the dev environment](https://github.com/Augugrumi/TorreArchimedeBot/wiki/DevEnvironment) first.
+start [setting up the dev environment](https://github.com/Augugrumi/TorreArchimedeBot/wiki/Dev-Environment) first.
